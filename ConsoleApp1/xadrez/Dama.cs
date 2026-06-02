@@ -26,7 +26,7 @@ namespace xadrez
 
             Posicao pos = new Posicao(0, 0);
 
-            //esquerda
+            // Esquerda
             pos.definirValores(posicao.linha, posicao.coluna - 1);
             while (tab.posicaoValida(pos) && podeMover(pos))
             {
@@ -38,7 +38,7 @@ namespace xadrez
                 pos.definirValores(pos.linha, pos.coluna - 1);
             }
 
-            //direita
+            // Direita
             pos.definirValores(posicao.linha, posicao.coluna + 1);
             while (tab.posicaoValida(pos) && podeMover(pos))
             {
@@ -50,7 +50,7 @@ namespace xadrez
                 pos.definirValores(pos.linha, pos.coluna + 1);
             }
 
-            //acima
+            // Acima
             pos.definirValores(posicao.linha - 1, posicao.coluna);
             while (tab.posicaoValida(pos) && podeMover(pos))
             {
@@ -62,7 +62,7 @@ namespace xadrez
                 pos.definirValores(pos.linha - 1, pos.coluna);
             }
 
-            //abaixo
+            // Abaixo
             pos.definirValores(posicao.linha + 1, posicao.coluna);
             while (tab.posicaoValida(pos) && podeMover(pos))
             {
@@ -74,7 +74,7 @@ namespace xadrez
                 pos.definirValores(pos.linha + 1, pos.coluna);
             }
 
-            //Noroeste
+            // Noroeste
             pos.definirValores(posicao.linha - 1, posicao.coluna - 1);
             while (tab.posicaoValida(pos) && podeMover(pos))
             {
@@ -86,7 +86,7 @@ namespace xadrez
                 pos.definirValores(pos.linha - 1, pos.coluna - 1);
             }
 
-            //Nordeste
+            // Nordeste
             pos.definirValores(posicao.linha - 1, posicao.coluna + 1);
             while (tab.posicaoValida(pos) && podeMover(pos))
             {
@@ -98,7 +98,7 @@ namespace xadrez
                 pos.definirValores(pos.linha - 1, pos.coluna + 1);
             }
 
-            //Sudeste
+            // Sudeste
             pos.definirValores(posicao.linha + 1, posicao.coluna + 1);
             while (tab.posicaoValida(pos) && podeMover(pos))
             {
@@ -110,7 +110,7 @@ namespace xadrez
                 pos.definirValores(pos.linha + 1, pos.coluna + 1);
             }
 
-            //Sudoeste
+            // Sudoeste
             pos.definirValores(posicao.linha + 1, posicao.coluna - 1);
             while (tab.posicaoValida(pos) && podeMover(pos))
             {
